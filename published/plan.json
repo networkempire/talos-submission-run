@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hero",
+    "role": "hero",
+    "copy_focus": "Reframe the buyer's pain as a sequencing problem, not a tool problem. Subhead carries pain -> promise -> offer ($97 owned asset), with free Move Finder quiz as primary CTA and 'own the Engine' as secondary. Micro-trust line: 7 questions, no account, 30-day guarantee.",
+    "image": "hero.png",
+    "image_mode": "background"
+  },
+  {
+    "id": "problem_exposure",
+    "role": "problem_exposure",
+    "copy_focus": "'You're not behind. You're buried.' Mirrors voice-of-customer pain: a new tool every week, prompt collections and courses that never answer 'what first', subscriptions you keep canceling, and the doubt about working on the right thing. Renames it as a decision gap, not a skills or tools gap.",
+    "image": "persona.png",
+    "image_mode": "inline"
+  },
+  {
+    "id": "objection_crusher",
+    "role": "objection_crusher",
+    "copy_focus": "'More tools, more prompts, more courses — all the same trap.' Honest category comparison of prompt collections, courses, AI tools, and agencies/consultants ($5K-$22K/mo). Plants the fractional-CMO anchor and argues the real need is a decision layer that removes options rather than adding noise.",
+    "image": "environment.png",
+    "image_mode": "background"
+  },
+  {
+    "id": "solution_showcase",
+    "role": "solution_showcase",
+    "copy_focus": "Introduce the Domination Engine as an AI Marketing Operating System — the decision layer on top of your existing stack. You tell it your situation, it prescribes the next move in order with tool-agnostic workflows. No lock-in, own it once for $97.",
+    "image": "in-use.png",
+    "image_mode": "inline"
+  },
+  {
+    "id": "proof_points",
+    "role": "proof_points",
+    "copy_focus": "'Everything inside the Engine' — the offer stack as feature -> benefit -> outcome: the Orchestrator decision layer, 12-15 tool-agnostic workflows, the Notion/Sheets operating hub, the interpretation guide, instant delivery, and an optional annual add-on. Headline benefit: stop evaluating, start executing one move at a time.",
+    "image": "feature-icons.svg",
+    "image_mode": "inline"
+  },
+  {
+    "id": "how_it_works",
+    "role": "solution_showcase",
+    "copy_focus": "'How it works — in 3 steps': Diagnose (free 7-question Move Finder returns archetype and #1 move), Sequence (prescribes top move and the order of next moves for your situation), Execute (run each move with the copy-paste tool-agnostic workflow). Lowers perceived complexity and reinforces the free -> owned ladder.",
+    "image": null,
+    "image_mode": "inline"
+  },
+  {
+    "id": "authority_builder",
+    "role": "authority_builder",
+    "copy_focus": "'We'd rather show you than tell you.' Honest, proof-light trust building: refuses to fake testimonials, lets the free quiz and $27 Domination Matrix demonstrate the mechanic, backs every paid tier with a 30-day money-back guarantee, and notes founding-member results will be published as they land.",
+    "image": "social-1.svg",
+    "image_mode": "inline"
+  },
+  {
+    "id": "call_to_action",
+    "role": "call_to_action",
+    "copy_focus": "The anchor close: the judgment a fractional CMO sells for thousands a month, owned for $97. Drives the primary action ladder — take the free Move Finder quiz, buy the $27 Domination Matrix Starter, then own the Engine for $97 — framing the price as relief against the agency anchor.",
+    "image": "og-card.svg",
+    "image_mode": "inline"
+  },
+  {
+    "id": "footer",
+    "role": "footer",
+    "copy_focus": "Closing navigation, trademark/brand lines, guarantee reminder, secondary social links, and the final low-friction nudge back to the free quiz CTA.",
+    "image": "social-2.svg",
+    "image_mode": "inline"
+  }
+]

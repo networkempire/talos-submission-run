@@ -1,0 +1,403 @@
+/* ============================================================
+   Market Domination Solutions — brand.css
+   MDS contract v1 — dark-first (black bg / white text / red accent)
+   Body: Poppins (Google). Headings: Cinzel, serif (Trajan Pro fallback).
+   Color discipline: ONLY the variables in :root are used for color.
+   ============================================================ */
+
+/* ---- Web fonts (Poppins + Cinzel via Google Fonts) ---- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============================================================
+   DESIGN TOKENS — define once, reuse everywhere via var(--name)
+   ============================================================ */
+:root {
+  /* --- Brand palette (semantic roles, dark-first) --- */
+  --bg:          #0a0a0a; /* rebel_black     */
+  --surface:     #181818; /* char_surface    */
+  --surface-2:   #3e3e3e; /* iron / raised   */
+  --text:        #ebebeb; /* clean_white     */
+  --text-2:      #bfbfbf; /* silver          */
+  --muted:       #7f7f7f; /* smoke           */
+  --accent:      #db3838; /* defiant_red     */
+  --accent-deep: #8b0108; /* dark_courage    */
+  --gold:        #cca557; /* outlaw_gold     */
+  --border:      #3e3e3e; /* iron border     */
+
+  /* --- Supporting brand reds/golds (used only inside gradients/hover) --- */
+  --accent-hover:  #de4141; /* defiant_red_2 — brighter gradient start on hover */
+  --crimson:       #a10000; /* crimson_fire — decorative deep red               */
+  --gold-bright:   #ddb75e; /* bright_gold                                      */
+  --black:         #0a0a0a; /* near-black button text on gold                   */
+  --white:         #ffffff; /* white button text on red                         */
+  --overlay:       rgba(10, 10, 10, 0.75); /* hero dark overlay                  */
+
+  /* --- Type scale (base 16px, ratio ~1.333) --- */
+  --fs-sm:   0.875rem;  /* ~14px — smallest allowed UI/body text */
+  --fs-base: 1rem;      /* 16px                                  */
+  --fs-md:   1.333rem;  /* ~21.3px                               */
+  --fs-lg:   1.777rem;  /* ~28.4px                               */
+  --fs-xl:   2.369rem;  /* ~37.9px                               */
+  --fs-2xl:  3.157rem;  /* ~50.5px                               */
+  --fs-3xl:  4.209rem;  /* ~67.3px                               */
+
+  /* --- Spacing scale (8px base) --- */
+  --sp-xs:  0.5rem;   /* 8  */
+  --sp-sm:  0.75rem;  /* 12 */
+  --sp-md:  1rem;     /* 16 */
+  --sp-lg:  1.5rem;   /* 24 */
+  --sp-xl:  2rem;     /* 32 */
+  --sp-2xl: 3rem;     /* 48 */
+  --sp-3xl: 4rem;     /* 64 */
+  --sp-4xl: 6rem;     /* 96 */
+
+  /* --- Radii --- */
+  --radius-sm: 8px;
+  --radius:    14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* --- Fonts --- */
+  --font-body: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-head: 'Cinzel', 'Trajan Pro', Georgia, 'Times New Roman', serif;
+}
+
+/* ============================================================
+   GLOBAL RESETS — no image or box may overflow the page
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  /* never scroll sideways */
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Media never blows out its container */
+img,
+video,
+iframe,
+table,
+pre {
+  max-width: 100%;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+
+p {
+  margin: 0 0 var(--sp-md);
+  color: var(--text);
+}
+
+/* ============================================================
+   TYPOGRAPHY — serif headings, clear scale, nothing below ~14px
+   ============================================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 var(--sp-md);
+  color: var(--text);
+  letter-spacing: 0.01em;
+  /* long words wrap instead of pushing the page wide */
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+h1 { font-size: var(--fs-2xl); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-lg); }
+h4 { font-size: var(--fs-md); }
+h5 { font-size: var(--fs-base); }
+h6 { font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.08em; }
+
+small {
+  font-size: var(--fs-sm); /* never below ~14px */
+}
+
+/* ============================================================
+   LAYOUT UTILITIES
+   ============================================================ */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--sp-lg);
+  padding-right: var(--sp-lg);
+}
+
+.section {
+  padding-top: var(--sp-3xl);
+  padding-bottom: var(--sp-3xl);
+  /* never wider than the viewport */
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ---- Eyebrow: small uppercase gold label ---- */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm); /* ~14px, not smaller */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin: 0 0 var(--sp-sm);
+}
+
+/* ---- Headline: large serif heading ---- */
+.headline {
+  font-family: var(--font-head);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin: 0 0 var(--sp-lg);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* ---- Accent: defiant-red emphasis on ONE word ---- */
+.accent {
+  color: var(--accent);
+}
+
+/* ---- Lead: large intro paragraph ---- */
+.lead {
+  font-size: var(--fs-md);
+  line-height: 1.55;
+  color: var(--text-2);
+  max-width: 60ch;
+  margin: 0 0 var(--sp-lg);
+}
+
+/* Muted helper text (captions only) */
+.muted {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+/* ============================================================
+   BUTTONS — always gradient fills, never flat, strong contrast
+   ============================================================ */
+.btn-primary,
+.btn-gold {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-base); /* never tiny */
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  padding: var(--sp-sm) var(--sp-xl);
+  border-radius: var(--radius-pill);
+  border: 0;
+  cursor: pointer;
+  transition: filter 0.18s ease, transform 0.18s ease, background-position 0.3s ease;
+  max-width: 100%;
+}
+.btn-primary:hover,
+.btn-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+/* Primary: bright-red -> dark-red gradient, WHITE text (#ffffff) */
+.btn-primary {
+  color: var(--white);
+  background-image: linear-gradient(90deg, var(--accent) 0%, var(--accent-deep) 100%);
+}
+.btn-primary:hover {
+  color: var(--white); /* never red text on red fill */
+  /* hover: shift gradient brighter (#de4141 start) */
+  background-image: linear-gradient(90deg, var(--accent-hover) 0%, var(--crimson) 100%);
+}
+
+/* Gold: gold gradient fill, near-BLACK text (#0a0a0a) */
+.btn-gold {
+  color: var(--black);
+  background-image: linear-gradient(90deg, var(--gold-bright) 0%, var(--gold) 100%);
+}
+.btn-gold:hover {
+  color: var(--black);
+  background-image: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 100%);
+}
+
+/* ============================================================
+   GRIDS — CSS grid, collapse to one column under 640px
+   ============================================================ */
+.grid-2,
+.grid-3 {
+  display: grid;
+  gap: var(--sp-lg);
+  width: 100%;
+  max-width: 100%;
+}
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* minmax(0,1fr) ensures children can shrink and never overflow */
+
+@media (max-width: 640px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   CARD — surface bg, border, padding, radius (also for stat/feature/callout boxes)
+   ============================================================ */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--sp-xl);
+  color: var(--text);
+  max-width: 100%;
+}
+.card h2,
+.card h3,
+.card h4 {
+  margin-top: 0;
+}
+.card .eyebrow {
+  color: var(--gold);
+}
+
+/* ============================================================
+   MEDIA — rounded image wrapper, img covers
+   ============================================================ */
+.media {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  width: 100%;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================================
+   HERO — full-bleed section, optional bg image + dark overlay
+   ============================================================ */
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding-top: var(--sp-4xl);
+  padding-bottom: var(--sp-4xl);
+  background-color: var(--bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Dark overlay so text stays legible over any background image */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--overlay);
+  z-index: -1;
+}
+
+/* Keep hero content above the overlay and inside the page */
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero .headline {
+  font-size: var(--fs-3xl);
+}
+.hero .lead {
+  color: var(--text);
+}
+
+/* ============================================================
+   RESPONSIVE TYPE — scale headings down on small screens
+   (still never below ~14px for body/UI)
+   ============================================================ */
+@media (max-width: 900px) {
+  :root {
+    --fs-3xl: 3.157rem;
+    --fs-2xl: 2.369rem;
+    --fs-xl:  1.777rem;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --fs-3xl: 2.369rem;
+    --fs-2xl: 1.953rem;
+    --fs-xl:  1.6rem;
+    --fs-lg:  1.4rem;
+    --fs-md:  1.15rem;
+  }
+  .container {
+    padding-left: var(--sp-md);
+    padding-right: var(--sp-md);
+  }
+  .section {
+    padding-top: var(--sp-2xl);
+    padding-bottom: var(--sp-2xl);
+  }
+  .card {
+    padding: var(--sp-lg);
+  }
+  .btn-primary,
+  .btn-gold {
+    display: block;
+    width: 100%; /* full-width tap targets, still inside container */
+  }
+}
+
+/* ============================================================
+   FOCUS STATE — accessible keyboard focus in brand color
+   ============================================================ */
+a:focus-visible,
+.btn-primary:focus-visible,
+.btn-gold:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 2px;
+}

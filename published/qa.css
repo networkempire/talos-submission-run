@@ -1,0 +1,21 @@
+I'll analyze this landing page against the brand contract. Let me identify the issues before writing the corrective CSS.
+
+Let me work through the audit systematically.
+
+**Key issues I can identify:**
+
+1. **Hero buttons reversed contrast/order**: The hero uses `.btn-gold` for the *primary free* action and `.btn-primary` (red) for the paid — but more critically, brand says CTAs should follow grammar. The bigger issue: gold should be reserved for premium highlights, red used sparingly. Multiple sections stack red + gold buttons together repeatedly.
+
+2. **SVG off-palette `success` green** — the contract has `#3ecf8e` green for success, but the checklist explicitly forbids green. The second SVG is cut off but the first SVG uses a gradient `goldStroke` going gold→`#a10000` (acceptable, both brand). Need to check for stray colors.
+
+3. **SVG label text too small**: `font-size="12"` and `font-size="13"` are below the ~14px minimum. The text in SVG (viewBox-relative) — the 12px/13px labels and 17px. The 12 and 13 are below 14px threshold.
+
+4. **SVG body font is sans-serif system stack** — that's fine for icon labels (Poppins-ish), but headings should be serif. The `.lbl` class uses system sans — acceptable as body, but should be Poppins.
+
+5. **Gold overuse / red overuse**: red accent words appear in nearly every headline (sequencing, buried, trap, Operating, Engine, steps, show) — red used too liberally, not "sparingly." Gold buttons appear in every CTA pair.
+
+6. **Layout**: SVG `viewBox 0 0 1080 1080` is large but constrained by media wrapper. Grid collapses at 640px. The hero `grid-2` puts two buttons side by side — fine.
+
+Since the page HTML is truncated (second SVG cut off), I'll write defensive corrective CSS that catches the documented patterns: forbidden colors anywhere (including any teal/amber/green/blue in SVGs), SVG text sizing, button contrast enforcement, red-accent restraint, and overflow safety. This is established CSS/brand knowledge — no web search needed.
+
+Let me write the corrective stylesheet.

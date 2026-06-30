@@ -1,0 +1,99 @@
+<svg viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine — Stop buying tools. Start making the right move.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="0.55" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#181818"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cca557"/>
+      <stop offset="1" stop-color="#a17f3a"/>
+    </linearGradient>
+    <linearGradient id="redfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#db3838"/>
+      <stop offset="1" stop-color="#a10000"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#db3838" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#a10000" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <rect width="1080" height="1080" fill="url(#glow)"/>
+
+  <!-- Faint matrix grid texture (brand-on-brand) -->
+  <g stroke="#181818" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="270" x2="1080" y2="270"/>
+    <line x1="0" y1="540" x2="1080" y2="540"/>
+    <line x1="0" y1="810" x2="1080" y2="810"/>
+    <line x1="270" y1="0" x2="270" y2="1080"/>
+    <line x1="540" y1="0" x2="540" y2="1080"/>
+    <line x1="810" y1="0" x2="810" y2="1080"/>
+  </g>
+
+  <!-- Frame border -->
+  <rect x="40" y="40" width="1000" height="1000" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="40" y="40" width="1000" height="6" fill="url(#redfade)"/>
+
+  <!-- Eyebrow / kicker -->
+  <g font-family="sans-serif">
+    <rect x="80" y="108" width="14" height="14" fill="#db3838"/>
+    <text x="112" y="120" fill="#bfbfbf" font-size="22" letter-spacing="6" font-weight="700">THE AI MARKETING OPERATING SYSTEM</text>
+  </g>
+
+  <!-- Focal headline -->
+  <g font-family="serif" fill="#ebebeb">
+    <text x="80" y="248" font-size="92" font-weight="700" letter-spacing="-1">Stop buying</text>
+    <text x="80" y="346" font-size="92" font-weight="700" letter-spacing="-1">tools. Start</text>
+    <text x="80" y="444" font-size="92" font-weight="700" letter-spacing="-1">making the</text>
+    <text x="80" y="542" font-size="92" font-weight="700" letter-spacing="-1" fill="#db3838">right move.</text>
+  </g>
+
+  <!-- Subhead -->
+  <text x="80" y="612" font-family="sans-serif" fill="#bfbfbf" font-size="27" font-weight="400">
+    One decision layer tells you the #1 move <tspan fill="#cca557" font-weight="700">— in sequence —</tspan>
+  </text>
+  <text x="80" y="650" font-family="sans-serif" fill="#bfbfbf" font-size="27" font-weight="400">
+    for your exact situation, then ships the workflows to run it.
+  </text>
+
+  <!-- Divider -->
+  <line x1="80" y1="700" x2="1000" y2="700" stroke="#181818" stroke-width="2"/>
+
+  <!-- Proof / result stat row -->
+  <g font-family="sans-serif">
+    <!-- Stat 1 -->
+    <text x="80" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">5</text>
+    <text x="80" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">moves, sequenced</text>
+    <text x="80" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— not 50 prompts</text>
+
+    <line x1="360" y1="745" x2="360" y2="880" stroke="#181818" stroke-width="2"/>
+
+    <!-- Stat 2 -->
+    <text x="408" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">$97</text>
+    <text x="408" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">owned core asset</text>
+    <text x="408" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— not a subscription</text>
+
+    <line x1="730" y1="745" x2="730" y2="880" stroke="#181818" stroke-width="2"/>
+
+    <!-- Stat 3 -->
+    <text x="778" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">0</text>
+    <text x="778" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">vendor lock-in</text>
+    <text x="778" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— runs in any LLM</text>
+  </g>
+
+  <!-- CTA bar -->
+  <g>
+    <rect x="80" y="932" width="540" height="80" rx="4" fill="url(#redfade)"/>
+    <text x="350" y="982" text-anchor="middle" font-family="sans-serif" fill="#ebebeb" font-size="28" font-weight="700" letter-spacing="1">Run the AI Marketing Move Finder™</text>
+  </g>
+
+  <!-- Brand lockup -->
+  <g font-family="serif">
+    <text x="1000" y="975" text-anchor="end" fill="#ebebeb" font-size="34" font-weight="700">Domination Engine™</text>
+    <text x="1000" y="1006" text-anchor="end" font-family="sans-serif" fill="#bfbfbf" font-size="18" letter-spacing="2">POWERED BY THE DOMINATION MATRIX™</text>
+  </g>
+</svg>

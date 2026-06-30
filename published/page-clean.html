@@ -1,0 +1,1257 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Domination Engine™ — Sales Page Copy</title><style>@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Cinzel:wght@400;600;700&display=swap');
+/* ============================================================
+   Market Domination Solutions — brand.css
+   MDS contract v1 — dark-first (black bg / white text / red accent)
+   Body: Poppins (Google). Headings: Cinzel, serif (Trajan Pro fallback).
+   Color discipline: ONLY the variables in :root are used for color.
+   ============================================================ */
+
+/* ---- Web fonts (Poppins + Cinzel via Google Fonts) ---- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============================================================
+   DESIGN TOKENS — define once, reuse everywhere via var(--name)
+   ============================================================ */
+:root {
+  /* --- Brand palette (semantic roles, dark-first) --- */
+  --bg:          #0a0a0a; /* rebel_black     */
+  --surface:     #181818; /* char_surface    */
+  --surface-2:   #3e3e3e; /* iron / raised   */
+  --text:        #ebebeb; /* clean_white     */
+  --text-2:      #bfbfbf; /* silver          */
+  --muted:       #7f7f7f; /* smoke           */
+  --accent:      #db3838; /* defiant_red     */
+  --accent-deep: #8b0108; /* dark_courage    */
+  --gold:        #cca557; /* outlaw_gold     */
+  --border:      #3e3e3e; /* iron border     */
+
+  /* --- Supporting brand reds/golds (used only inside gradients/hover) --- */
+  --accent-hover:  #de4141; /* defiant_red_2 — brighter gradient start on hover */
+  --crimson:       #a10000; /* crimson_fire — decorative deep red               */
+  --gold-bright:   #ddb75e; /* bright_gold                                      */
+  --black:         #0a0a0a; /* near-black button text on gold                   */
+  --white:         #ffffff; /* white button text on red                         */
+  --overlay:       rgba(10, 10, 10, 0.75); /* hero dark overlay                  */
+
+  /* --- Type scale (base 16px, ratio ~1.333) --- */
+  --fs-sm:   0.875rem;  /* ~14px — smallest allowed UI/body text */
+  --fs-base: 1rem;      /* 16px                                  */
+  --fs-md:   1.333rem;  /* ~21.3px                               */
+  --fs-lg:   1.777rem;  /* ~28.4px                               */
+  --fs-xl:   2.369rem;  /* ~37.9px                               */
+  --fs-2xl:  3.157rem;  /* ~50.5px                               */
+  --fs-3xl:  4.209rem;  /* ~67.3px                               */
+
+  /* --- Spacing scale (8px base) --- */
+  --sp-xs:  0.5rem;   /* 8  */
+  --sp-sm:  0.75rem;  /* 12 */
+  --sp-md:  1rem;     /* 16 */
+  --sp-lg:  1.5rem;   /* 24 */
+  --sp-xl:  2rem;     /* 32 */
+  --sp-2xl: 3rem;     /* 48 */
+  --sp-3xl: 4rem;     /* 64 */
+  --sp-4xl: 6rem;     /* 96 */
+
+  /* --- Radii --- */
+  --radius-sm: 8px;
+  --radius:    14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* --- Fonts --- */
+  --font-body: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-head: 'Cinzel', 'Trajan Pro', Georgia, 'Times New Roman', serif;
+}
+
+/* ============================================================
+   GLOBAL RESETS — no image or box may overflow the page
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  /* never scroll sideways */
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Media never blows out its container */
+img,
+video,
+iframe,
+table,
+pre {
+  max-width: 100%;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+
+p {
+  margin: 0 0 var(--sp-md);
+  color: var(--text);
+}
+
+/* ============================================================
+   TYPOGRAPHY — serif headings, clear scale, nothing below ~14px
+   ============================================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 var(--sp-md);
+  color: var(--text);
+  letter-spacing: 0.01em;
+  /* long words wrap instead of pushing the page wide */
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+h1 { font-size: var(--fs-2xl); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-lg); }
+h4 { font-size: var(--fs-md); }
+h5 { font-size: var(--fs-base); }
+h6 { font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.08em; }
+
+small {
+  font-size: var(--fs-sm); /* never below ~14px */
+}
+
+/* ============================================================
+   LAYOUT UTILITIES
+   ============================================================ */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--sp-lg);
+  padding-right: var(--sp-lg);
+}
+
+.section {
+  padding-top: var(--sp-3xl);
+  padding-bottom: var(--sp-3xl);
+  /* never wider than the viewport */
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ---- Eyebrow: small uppercase gold label ---- */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm); /* ~14px, not smaller */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin: 0 0 var(--sp-sm);
+}
+
+/* ---- Headline: large serif heading ---- */
+.headline {
+  font-family: var(--font-head);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin: 0 0 var(--sp-lg);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* ---- Accent: defiant-red emphasis on ONE word ---- */
+.accent {
+  color: var(--accent);
+}
+
+/* ---- Lead: large intro paragraph ---- */
+.lead {
+  font-size: var(--fs-md);
+  line-height: 1.55;
+  color: var(--text-2);
+  max-width: 60ch;
+  margin: 0 0 var(--sp-lg);
+}
+
+/* Muted helper text (captions only) */
+.muted {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+/* ============================================================
+   BUTTONS — always gradient fills, never flat, strong contrast
+   ============================================================ */
+.btn-primary,
+.btn-gold {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-base); /* never tiny */
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  padding: var(--sp-sm) var(--sp-xl);
+  border-radius: var(--radius-pill);
+  border: 0;
+  cursor: pointer;
+  transition: filter 0.18s ease, transform 0.18s ease, background-position 0.3s ease;
+  max-width: 100%;
+}
+.btn-primary:hover,
+.btn-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+/* Primary: bright-red -> dark-red gradient, WHITE text (#ffffff) */
+.btn-primary {
+  color: var(--white);
+  background-image: linear-gradient(90deg, var(--accent) 0%, var(--accent-deep) 100%);
+}
+.btn-primary:hover {
+  color: var(--white); /* never red text on red fill */
+  /* hover: shift gradient brighter (#de4141 start) */
+  background-image: linear-gradient(90deg, var(--accent-hover) 0%, var(--crimson) 100%);
+}
+
+/* Gold: gold gradient fill, near-BLACK text (#0a0a0a) */
+.btn-gold {
+  color: var(--black);
+  background-image: linear-gradient(90deg, var(--gold-bright) 0%, var(--gold) 100%);
+}
+.btn-gold:hover {
+  color: var(--black);
+  background-image: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 100%);
+}
+
+/* ============================================================
+   GRIDS — CSS grid, collapse to one column under 640px
+   ============================================================ */
+.grid-2,
+.grid-3 {
+  display: grid;
+  gap: var(--sp-lg);
+  width: 100%;
+  max-width: 100%;
+}
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* minmax(0,1fr) ensures children can shrink and never overflow */
+
+@media (max-width: 640px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   CARD — surface bg, border, padding, radius (also for stat/feature/callout boxes)
+   ============================================================ */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--sp-xl);
+  color: var(--text);
+  max-width: 100%;
+}
+.card h2,
+.card h3,
+.card h4 {
+  margin-top: 0;
+}
+.card .eyebrow {
+  color: var(--gold);
+}
+
+/* ============================================================
+   MEDIA — rounded image wrapper, img covers
+   ============================================================ */
+.media {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  width: 100%;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================================
+   HERO — full-bleed section, optional bg image + dark overlay
+   ============================================================ */
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding-top: var(--sp-4xl);
+  padding-bottom: var(--sp-4xl);
+  background-color: var(--bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Dark overlay so text stays legible over any background image */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--overlay);
+  z-index: -1;
+}
+
+/* Keep hero content above the overlay and inside the page */
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero .headline {
+  font-size: var(--fs-3xl);
+}
+.hero .lead {
+  color: var(--text);
+}
+
+/* ============================================================
+   RESPONSIVE TYPE — scale headings down on small screens
+   (still never below ~14px for body/UI)
+   ============================================================ */
+@media (max-width: 900px) {
+  :root {
+    --fs-3xl: 3.157rem;
+    --fs-2xl: 2.369rem;
+    --fs-xl:  1.777rem;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --fs-3xl: 2.369rem;
+    --fs-2xl: 1.953rem;
+    --fs-xl:  1.6rem;
+    --fs-lg:  1.4rem;
+    --fs-md:  1.15rem;
+  }
+  .container {
+    padding-left: var(--sp-md);
+    padding-right: var(--sp-md);
+  }
+  .section {
+    padding-top: var(--sp-2xl);
+    padding-bottom: var(--sp-2xl);
+  }
+  .card {
+    padding: var(--sp-lg);
+  }
+  .btn-primary,
+  .btn-gold {
+    display: block;
+    width: 100%; /* full-width tap targets, still inside container */
+  }
+}
+
+/* ============================================================
+   FOCUS STATE — accessible keyboard focus in brand color
+   ============================================================ */
+a:focus-visible,
+.btn-primary:focus-visible,
+.btn-gold:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 2px;
+}
+*{box-sizing:border-box}img{max-width:100%;height:auto;display:block}
+.media{overflow:hidden}.media img{width:100%;object-fit:cover}
+.talos-page{background:var(--bg,#0a0a0a);color:var(--text,#ebebeb);overflow-x:hidden;max-width:100%;font-size:16px;line-height:1.6}
+.talos-page *{max-width:100%}
+.talos-page svg{max-width:100%;height:auto}
+.talos-page .section,.talos-page .container{width:100%}
+.talos-page .btn-primary{color:#fff!important}.talos-page .btn-gold{color:#0a0a0a!important}
+.talos-page .grid-2,.talos-page .grid-3{display:grid;gap:24px}
+@media(max-width:640px){.talos-page .grid-2,.talos-page .grid-3{grid-template-columns:1fr!important}}
+/* --- design QA corrections --- */
+I'll analyze this landing page against the brand contract. Let me identify the issues before writing the corrective CSS.
+
+Let me work through the audit systematically.
+
+**Key issues I can identify:**
+
+1. **Hero buttons reversed contrast/order**: The hero uses `.btn-gold` for the *primary free* action and `.btn-primary` (red) for the paid — but more critically, brand says CTAs should follow grammar. The bigger issue: gold should be reserved for premium highlights, red used sparingly. Multiple sections stack red + gold buttons together repeatedly.
+
+2. **SVG off-palette `success` green** — the contract has `#3ecf8e` green for success, but the checklist explicitly forbids green. The second SVG is cut off but the first SVG uses a gradient `goldStroke` going gold→`#a10000` (acceptable, both brand). Need to check for stray colors.
+
+3. **SVG label text too small**: `font-size="12"` and `font-size="13"` are below the ~14px minimum. The text in SVG (viewBox-relative) — the 12px/13px labels and 17px. The 12 and 13 are below 14px threshold.
+
+4. **SVG body font is sans-serif system stack** — that's fine for icon labels (Poppins-ish), but headings should be serif. The `.lbl` class uses system sans — acceptable as body, but should be Poppins.
+
+5. **Gold overuse / red overuse**: red accent words appear in nearly every headline (sequencing, buried, trap, Operating, Engine, steps, show) — red used too liberally, not "sparingly." Gold buttons appear in every CTA pair.
+
+6. **Layout**: SVG `viewBox 0 0 1080 1080` is large but constrained by media wrapper. Grid collapses at 640px. The hero `grid-2` puts two buttons side by side — fine.
+
+Since the page HTML is truncated (second SVG cut off), I'll write defensive corrective CSS that catches the documented patterns: forbidden colors anywhere (including any teal/amber/green/blue in SVGs), SVG text sizing, button contrast enforcement, red-accent restraint, and overflow safety. This is established CSS/brand knowledge — no web search needed.
+
+Let me write the corrective stylesheet.</style></head><body><section class="section hero" style="background-image:linear-gradient(rgba(10,10,10,.72),rgba(10,10,10,.72)),url(https://dev.mynewsite.rocks/mds/wp-content/uploads/2026/06/hero-4.png);background-size:cover;background-position:center">
+  <div class="container">
+    <p class="eyebrow">The Domination Engine™ — AI Marketing OS</p>
+
+    <h1 class="headline">You don't have a tool problem. You have a <span class="accent">sequencing</span> problem.</h1>
+
+    <p class="lead">There's a new AI marketing tool every week — and not one of them tells you which move to make next, in what order, for the business you actually run. The Domination Engine™ does. It diagnoses your exact situation, prescribes the next move, and hands you the tool-agnostic workflows to run it. Own it once for $97. Not one more subscription you'll cancel.</p>
+
+    <div class="grid-2">
+      <a class="btn-gold" href="#move-finder">Find My #1 Move — Free →</a>
+      <a class="btn-primary" href="#buy">Own the Engine for $97 →</a>
+    </div>
+
+    <div class="card">
+      <p>7 questions. No account. See the Engine work on <em>your</em> situation before you spend a cent. 30-day money-back guarantee on every paid tier.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">The real problem</p>
+
+    <div class="grid-2">
+      <div>
+        <h2 class="headline">You're not behind. You're <span class="accent">buried</span>.</h2>
+
+        <p class="lead">You run a real business. You already use AI. You're not waiting for permission to start — you're drowning in the start.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <p>A new "must-use" tool drops every week, and you have no idea which one matters for <em>you</em>.</p>
+          </div>
+          <div class="card">
+            <p>You've bought the collections of prompts. You've sat through the courses. They handed you a pile — never the <em>answer</em> to "what do I do first?"</p>
+          </div>
+          <div class="card">
+            <p>Your card gets charged for subscriptions you stopped opening months ago. "Cancel" has become your most-used marketing verb.</p>
+          </div>
+          <div class="card">
+            <p>And underneath all of it, the quiet doubt: <em>am I even working on the right thing this week?</em></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <p>That's not a skills gap. That's not a tools gap. It's a <span class="accent">decision</span> gap. You have infinite options and zero sequencing — and no amount of new inventory fixes a decision you haven't made yet.</p>
+        </div>
+
+        <p>
+          <a class="btn-primary" href="#move-finder">Find My #1 Move — Free →</a>
+          <a class="btn-gold" href="#buy">Own the Engine for $97 →</a>
+        </p>
+      </div>
+
+      <div class="media">
+        <img src="https://dev.mynewsite.rocks/mds/wp-content/uploads/2026/06/persona.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background-image:linear-gradient(rgba(10,10,10,.72),rgba(10,10,10,.72)),url(https://dev.mynewsite.rocks/mds/wp-content/uploads/2026/06/environment.png);background-size:cover;background-position:center">
+  <div class="container">
+    <p class="eyebrow">The Honest Enemy</p>
+    <h2 class="headline">More tools, more prompts, more courses — all the same <span class="accent">trap.</span></h2>
+    <p class="lead">Here's the part nobody selling to you will admit: every category you've tried adds to the noise. Not one of them removes a single decision.</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Collections of prompts</h3>
+        <p>They hand you inventory. They don't tell you <em>which</em> move or <em>when</em>.</p>
+      </div>
+      <div class="card">
+        <h3>Marketing courses</h3>
+        <p>They teach tactics in general. They don't sequence anything for <em>your</em> exact situation.</p>
+      </div>
+      <div class="card">
+        <h3>More AI tools</h3>
+        <p>They add spend and one more thing to decide — capability without judgment.</p>
+      </div>
+      <div class="card">
+        <h3>Agencies &amp; consultants</h3>
+        <p>They can give you judgment — but at <strong>$5,000–$22,000 a month</strong>, on a 3–6 month commitment, and they usually leave you to execute.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="lead">Every one of these <em>adds</em> to the noise. The thing you actually need does the opposite — it <span class="accent">removes</span> options and tells you the next move. That's a decision layer. And it's the one thing the entire market describes but never ships.</p>
+      <a class="btn-primary" href="#quiz">Find My #1 Move — Free →</a>
+      <a class="btn-gold" href="#buy">Own the Engine for $97 →</a>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">The Solution</p>
+    <h2 class="headline">Meet the Domination Engine™ — your AI Marketing <span class="accent">Operating</span> System.</h2>
+
+    <div class="grid-2">
+      <div>
+        <p class="lead">The Domination Engine™ isn't another tool to learn or another bill to forget you're paying. It's the decision layer that sits on top of everything you already use.</p>
+
+        <p>You tell it your situation. It tells you the one move to make first, the next moves in order, and hands you the copy-paste workflows to run each one — in whatever AI you already have. No new platform. No lock-in. No "rebuild your stack around us."</p>
+
+        <div class="card">
+          <p>It's the answer to the only question that matters: <strong>which move, in what order, for the business you actually run.</strong></p>
+          <p>And you own it. One time. $97. Yours to keep.</p>
+          <a class="btn-primary" href="#quiz">Find My #1 Move — Free →</a>
+          <a class="btn-gold" href="#buy">Own the Engine for $97 →</a>
+        </div>
+      </div>
+
+      <div class="media">
+        <img src="https://dev.mynewsite.rocks/mds/wp-content/uploads/2026/06/in-use-4.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">What you get</p>
+    <h2 class="headline">Everything inside the <span class="accent">Engine</span></h2>
+    <p class="lead">You stop evaluating and start executing. One prescribed move at a time, in the right order, until &ldquo;what do I do next?&rdquo; is a question you no longer ask.</p>
+
+    <div class="media">
+      <svg viewBox="0 0 1000 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine feature icons">
+  <defs>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cca557"/>
+      <stop offset="1" stop-color="#a10000"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#181818"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <style>
+      .lbl { font-family: ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+      .ico { fill:none; stroke:#ebebeb; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+      .accent { stroke:#db3838; }
+      .gold { stroke:#cca557; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1000" height="240" fill="url(#bgGrad)"/>
+  <rect x="0.5" y="0.5" width="999" height="239" fill="none" stroke="#181818" stroke-width="1"/>
+
+  <!-- top hairline accent -->
+  <rect x="40" y="26" width="64" height="3" fill="#db3838"/>
+  <text x="116" y="33" class="lbl" font-size="13" letter-spacing="3" fill="#bfbfbf" font-weight="700">DOMINATION ENGINE&#8482; — THE AI MARKETING OS</text>
+
+  <!-- ============ ICON 1: DIAGNOSE / DECISION LAYER ============ -->
+  <g transform="translate(125,118)">
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#181818" stroke-width="14"/>
+    <circle cx="0" cy="0" r="44" class="ico gold"/>
+    <!-- crosshair diagnostic -->
+    <circle cx="0" cy="0" r="20" class="ico accent"/>
+    <circle cx="0" cy="0" r="4" fill="#db3838" stroke="none"/>
+    <line x1="0" y1="-44" x2="0" y2="-28" class="ico"/>
+    <line x1="0" y1="28" x2="0" y2="44" class="ico"/>
+    <line x1="-44" y1="0" x2="-28" y2="0" class="ico"/>
+    <line x1="28" y1="0" x2="44" y2="0" class="ico"/>
+  </g>
+  <text x="125" y="196" text-anchor="middle" class="lbl" font-size="17" font-weight="700" fill="#ebebeb">Diagnose</text>
+  <text x="125" y="216" text-anchor="middle" class="lbl" font-size="12" letter-spacing="0.5" fill="#bfbfbf">The decision layer</text>
+
+  <!-- divider -->
+  <line x1="250" y1="80" x2="250" y2="160" stroke="#181818" stroke-width="1.5"/>
+
+  <!-- ============ ICON 2: SEQUENCE / NEXT MOVES (Domination Matrix) ============ -->
+  <g transform="translate(375,118)">
+    <!-- ordered stepped nodes -->
+    <line x1="-42" y1="28" x2="42" y2="-28" class="ico" stroke-dasharray="1 9"/>
+    <circle cx="-42" cy="28" r="7" class="ico"/>
+    <circle cx="-14" cy="9" r="7" class="ico"/>
+    <circle cx="14" cy="-9" r="7" class="ico accent"/>
+    <circle cx="42" cy="-28" r="10" class="ico gold"/>
+    <path d="M 42 -38 l 0 -6 M 47 -34 l 4 -4" class="ico gold"/>
+  </g>
+  <text x="375" y="196" text-anchor="middle" class="lbl" font-size="17" font-weight="700" fill="#ebebeb">Sequence</text>
+  <text x="375" y="216" text-anchor="middle" class="lbl" font-size="12" letter-spacing="0.5" fill="#bfbfbf">Domination Matrix&#8482;</text>
+
+  <!-- divider -->
+  <line x1="500" y1="80" x2="500" y2="160" stroke="#181818" stroke-width="1.5"/>
+
+  <!-- ============ ICON 3: TOOL-AGNOSTIC WORKFLOWS ============ -->
+  <g transform="translate(625,118)">
+    <!-- copy-paste workflow window -->
+    <rect x="-40" y="-32" width="80" height="64" rx="6" class="ico"/>
+    <line x1="-40" y1="-18" x2="40" y2="-18" class="ico"/>
+    <circle cx="-31" cy="-25" r="2.2" fill="#db3838" stroke="none"/>
+    <circle cx="-23" cy="-25" r="2.2" fill="#cca557" stroke="none"/>
+    <line x1="-28" y1="-6" x2="20" y2="-6" class="ico accent"/>
+    <line x1="-28" y1="6" x2="28" y2="6" class="ico"/>
+    <line x1="-28" y1="18" x2="8" y2="18" class="ico"/>
+  </g>
+  <text x="625" y="196" text-anchor="middle" class="lbl" font-size="17" font-weight="700" fill="#ebebeb">Execute</text>
+  <text x="625" y="216" text-anchor="middle" class="lbl" font-size="12" letter-spacing="0.5" fill="#bfbfbf">Tool-agnostic workflows</text>
+
+  <!-- divider -->
+  <line x1="750" y1="80" x2="750" y2="160" stroke="#181818" stroke-width="1.5"/>
+
+  <!-- ============ ICON 4: OWNED ASSET (focal, gold) ============ -->
+  <g transform="translate(875,118)">
+    <!-- vault / keystone owned asset -->
+    <path d="M 0 -46 L 40 -23 L 40 23 L 0 46 L -40 23 L -40 -23 Z" class="ico gold"/>
+    <path d="M 0 -28 L 24 -14 L 24 14 L 0 28 L -24 14 L -24 -14 Z" class="ico accent"/>
+    <!-- lock = you own it -->
+    <rect x="-9" y="-2" width="18" height="15" rx="2.5" class="ico" fill="#0a0a0a"/>
+    <path d="M -5 -2 v -5 a 5 5 0 0 1 10 0 v 5" class="ico"/>
+  </g>
+  <text x="875" y="196" text-anchor="middle" class="lbl" font-size="17" font-weight="700" fill="#cca557">Own It</text>
+  <text x="875" y="216" text-anchor="middle" class="lbl" font-size="12" letter-spacing="0.5" fill="#bfbfbf">$97 owned asset, not SaaS</text>
+</svg>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <p class="eyebrow">The Orchestrator</p>
+        <h3>The decision layer</h3>
+        <p>The proprietary core that turns <em>your</em> situation into a sequenced set of prioritized moves &mdash; not generic advice. Your next move, decided for you.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">12&ndash;15 workflows</p>
+        <h3>Tool-agnostic, copy-paste</h3>
+        <p>Workflows that run in any AI you already use. No new tool to buy. No rebuild. Execute the move &mdash; today.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">The operating hub</p>
+        <h3>Notion / Sheets</h3>
+        <p>One place to run your marketing like a system instead of a scramble &mdash; your standing AI Marketing OS, not a download that rots in a folder.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">The interpretation guide</p>
+        <h3>Judgment you keep</h3>
+        <p>So you always know <em>why</em> a move comes first and what &ldquo;done&rdquo; looks like &mdash; judgment you keep, not a black box.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Instant delivery</p>
+        <h3>Own it, start in minutes</h3>
+        <p>Buy it, own it, start in minutes. No onboarding call to schedule, no waiting.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Optional annual add-on</p>
+        <h3>The living version, later</h3>
+        <p>For operators who want the living version later &mdash; at your pace, no pressure.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">The headline benefit</p>
+      <h3>Stop evaluating. Start executing &mdash; one move at a time.</h3>
+      <p>One prescribed move at a time, in the right order, for the business you actually run.</p>
+      <p>
+        <a class="btn-primary" href="#quiz">Find My #1 Move &mdash; Free &rarr;</a>
+        <a class="btn-gold" href="#buy">Own the Engine for $97 &rarr;</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">How it works</p>
+    <h2 class="headline">How it works — in 3 <span class="accent">steps</span></h2>
+    <p class="lead">From buried in options to one prescribed move at a time — diagnose, sequence, execute. Free to start, yours to keep.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <p class="eyebrow">Step 1</p>
+        <h3>Diagnose</h3>
+        <p>Take the free AI Marketing Move Finder™ quiz — 7 questions. The Engine reads your situation and returns your archetype and your #1 move. You see the mechanic work <em>before</em> you spend anything.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Step 2</p>
+        <h3>Sequence</h3>
+        <p>The Engine prescribes your top move and the next moves in order — built for your exact situation, not a generic checklist. No more guessing what's first.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Step 3</p>
+        <h3>Execute</h3>
+        <p>Run each move with the copy-paste, tool-agnostic workflow that ships with it — in the AI you already use. Ship the move. Move to the next one.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="lead">Three steps. Free to start, owned for $97 — one prescribed move at a time, until "what do I do next?" is a question you no longer ask.</p>
+      <p>
+        <a class="btn-primary" href="#move-finder">Find My #1 Move — Free →</a>
+        <a class="btn-gold" href="#buy">Own the Engine for $97 →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Proof, the honest way</p>
+    <h2 class="headline">We'd rather <span class="accent">show</span> you than tell you.</h2>
+
+    <div class="grid-2">
+      <div>
+        <p class="lead">We're a new system, and we're not going to fake a wall of testimonials we haven't earned yet. That's exactly the kind of move that put you on guard in the first place.</p>
+        <p>So we don't ask you to take our word for it. We hand you the mechanic and let it speak — no inflated claims, no borrowed credibility, no pressure.</p>
+      </div>
+      <div class="media">
+        <svg viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine social post">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#181818"/>
+      <stop offset="58%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <linearGradient id="goldStroke2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cca557"/>
+      <stop offset="50%" stop-color="#e6c887"/>
+      <stop offset="100%" stop-color="#cca557"/>
+    </linearGradient>
+    <linearGradient id="redFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#db3838"/>
+      <stop offset="100%" stop-color="#a10000"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6c887"/>
+      <stop offset="100%" stop-color="#cca557"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="url(#bgGlow)"/>
+
+  <!-- Faint grid / matrix texture -->
+  <g stroke="#ebebeb" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="180" x2="1080" y2="180"/>
+    <line x1="0" y1="360" x2="1080" y2="360"/>
+    <line x1="0" y1="540" x2="1080" y2="540"/>
+    <line x1="0" y1="720" x2="1080" y2="720"/>
+    <line x1="0" y1="900" x2="1080" y2="900"/>
+    <line x1="180" y1="0" x2="180" y2="1080"/>
+    <line x1="360" y1="0" x2="360" y2="1080"/>
+    <line x1="540" y1="0" x2="540" y2="1080"/>
+    <line x1="720" y1="0" x2="720" y2="1080"/>
+    <line x1="900" y1="0" x2="900" y2="1080"/>
+  </g>
+
+  <!-- Outer frame -->
+  <rect x="40" y="40" width="1000" height="1000" fill="none" stroke="#262626" stroke-width="1.5"/>
+  <rect x="40" y="40" width="1000" height="6" fill="url(#redFill)"/>
+
+  <!-- Eyebrow / brand line -->
+  <g transform="translate(96,128)">
+    <rect x="0" y="-2" width="34" height="34" rx="6" fill="none" stroke="url(#goldStroke2)" stroke-width="2"/>
+    <text x="9" y="23" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#cca557">D</text>
+    <text x="56" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" font-weight="700" fill="#bfbfbf">DOMINATION ENGINE™ · AI MARKETING OS</text>
+  </g>
+  <line x1="96" y1="186" x2="984" y2="186" stroke="#262626" stroke-width="1.5"/>
+
+  <!-- Kicker -->
+  <text x="96" y="278" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="3" font-weight="700" fill="#db3838">STOP DROWNING IN AI MARKETING NOISE</text>
+
+  <!-- HOOK / focal point -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#ebebeb">
+    <text x="94" y="392" font-size="98" letter-spacing="-1">Know the</text>
+    <text x="94" y="494" font-size="98" letter-spacing="-1">
+      <tspan fill="url(#goldText)">#1 move</tspan><tspan fill="#ebebeb"> to</tspan>
+    </text>
+    <text x="94" y="596" font-size="98" letter-spacing="-1">make next.</text>
+  </g>
+
+  <!-- Subhead -->
+  <text x="96" y="676" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#bfbfbf">A proprietary decision layer that tells you which AI</text>
+  <text x="96" y="716" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#bfbfbf">marketing move to make — and in what order.</text>
+
+  <!-- Feature row: the sequence -->
+  <g transform="translate(96,776)">
+    <!-- step 1 -->
+    <g transform="translate(0,0)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="278" height="118" rx="10" fill="#181818" stroke="#2c2c2c" stroke-width="1.5"/>
+      <rect x="0" y="0" width="5" height="118" rx="2.5" fill="url(#redFill)"/>
+      <text x="24" y="44" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" font-weight="700" fill="#cca557">DIAGNOSE</text>
+      <text x="24" y="78" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">Your exact</text>
+      <text x="24" y="104" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">situation</text>
+    </g>
+    <!-- step 2 -->
+    <g transform="translate(305,0)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="278" height="118" rx="10" fill="#181818" stroke="#2c2c2c" stroke-width="1.5"/>
+      <rect x="0" y="0" width="5" height="118" rx="2.5" fill="url(#redFill)"/>
+      <text x="24" y="44" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" font-weight="700" fill="#cca557">SEQUENCE</text>
+      <text x="24" y="78" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">The right</text>
+      <text x="24" y="104" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">moves in order</text>
+    </g>
+    <!-- step 3 -->
+    <g transform="translate(610,0)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="278" height="118" rx="10" fill="#181818" stroke="#2c2c2c" stroke-width="1.5"/>
+      <rect x="0" y="0" width="5" height="118" rx="2.5" fill="url(#redFill)"/>
+      <text x="24" y="44" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" font-weight="700" fill="#cca557">EXECUTE</text>
+      <text x="24" y="78" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">Copy-paste</text>
+      <text x="24" y="104" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#ebebeb">LLM workflows</text>
+    </g>
+  </g>
+
+  <!-- Footer / CTA -->
+  <g transform="translate(96,948)">
+    <text x="0" y="22" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#bfbfbf">Start free with the</text>
+    <text x="0" y="50" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#ebebeb">Domination Matrix™ triage</text>
+
+    <!-- CTA button -->
+    <g transform="translate(560,2)">
+      <rect x="0" y="0" width="328" height="62" rx="31" fill="url(#redFill)"/>
+      <rect x="0" y="0" width="328" height="62" rx="31" fill="none" stroke="url(#goldStroke2)" stroke-width="1.5" stroke-opacity="0.6"/>
+      <text x="164" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2" font-weight="700" fill="#ebebeb">FIND YOUR NEXT MOVE</text>
+    </g>
+  </g>
+</svg>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <p class="eyebrow">It's free, and it's the proof</p>
+        <h3>The quiz works on your real situation</h3>
+        <p>Take the AI Marketing Move Finder™ and the Engine reads <em>your</em> business — not a template. If the diagnosis doesn't feel like yours, you walk away having spent nothing.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">$27 demonstration</p>
+        <h3>The Domination Matrix™ shows the mechanic</h3>
+        <p>For the price of lunch, watch the decision layer turn your situation into a sequenced, prioritized move. See it work before you ever own the full Engine.</p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Zero-risk on every paid tier</p>
+        <h3>Backed by a 30-day money-back guarantee</h3>
+        <p>Every paid tier carries a 30-day money-back guarantee. If it doesn't earn its place in how you work, you get your money back. The risk is ours, not yours.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Earned, not invented</p>
+      <p>Founding-member results are coming. As they land, we'll publish them here — honestly and as they happen, not before. Until then, the free quiz and the $27 Matrix do the talking.</p>
+    </div>
+
+    <p>
+      <a class="btn-primary" href="#quiz">Find My #1 Move — Free →</a>
+      <a class="btn-gold" href="#buy">See it work for $27 →</a>
+    </p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">The Anchor Close</p>
+    <h2 class="headline">The judgment a fractional CMO sells for thousands a month — <span class="accent">owned</span> for $97.</h2>
+
+    <div class="grid-2">
+      <div>
+        <p class="lead">Agencies and consultants can give you judgment, but at $5,000–$22,000 a month, on a 3–6 month commitment — and they usually leave you to execute.</p>
+        <p>The Domination Engine™ is the same decision layer: it diagnoses your exact situation, prescribes the next move, and hands you the tool-agnostic workflows to run it. You own it once. $97. Yours to keep. Not one more subscription you'll cancel.</p>
+
+        <div class="card">
+          <p class="eyebrow">Take the next step</p>
+          <p>Start free, prove the mechanic on your own situation, then own the Engine — climb the ladder at your pace.</p>
+          <p>
+            <a class="btn-primary" href="#move-finder">Find My #1 Move — Free →</a>
+          </p>
+          <p>
+            <a class="btn-gold" href="#buy">Own the Engine for $97 →</a>
+          </p>
+          <p>7 questions. No account. 30-day money-back guarantee on every paid tier.</p>
+        </div>
+      </div>
+
+      <div class="media">
+        <svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine — the AI Marketing Operating System">
+  <defs>
+    <!-- Background gradient: black-dominant, subtle -->
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181818"/>
+      <stop offset="45%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+
+    <!-- Radial glow behind focal point, crimson -->
+    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a10000" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#a10000" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#a10000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gold metallic gradient for premium hairlines / mark -->
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cca557"/>
+      <stop offset="50%" stop-color="#e6cf95"/>
+      <stop offset="100%" stop-color="#cca557"/>
+    </linearGradient>
+
+    <!-- Red gradient for the brand-mark glyph -->
+    <linearGradient id="redGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#db3838"/>
+      <stop offset="100%" stop-color="#a10000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect x="0" y="0" width="1200" height="630" fill="url(#bgGrad3)"/>
+
+  <!-- Faint sequencing grid (the "matrix") — subtle texture, very low opacity -->
+  <g stroke="#181818" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Focal glow positioned near the mark -->
+  <ellipse cx="150" cy="315" rx="420" ry="360" fill="url(#crimsonGlow)"/>
+
+  <!-- Outer frame: thin gold hairline border, premium feel -->
+  <rect x="20" y="20" width="1160" height="590" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.55"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#db3838" stroke-width="1" opacity="0.18"/>
+
+  <!-- ============ BRAND MARK GLYPH ============ -->
+  <!-- Concentric "engine / orchestrator" mark: arrows sequencing into a core -->
+  <g transform="translate(112,180)">
+    <!-- outer ring -->
+    <circle cx="60" cy="60" r="58" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.85"/>
+    <!-- sequencing notches around ring -->
+    <g stroke="#a10000" stroke-width="3" stroke-linecap="round">
+      <line x1="60" y1="2" x2="60" y2="14"/>
+      <line x1="118" y1="60" x2="106" y2="60"/>
+      <line x1="60" y1="118" x2="60" y2="106"/>
+      <line x1="2" y1="60" x2="14" y2="60"/>
+    </g>
+    <!-- inner driving chevrons: the move-in-sequence motif -->
+    <g fill="none" stroke="url(#redGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="38,38 60,60 38,82"/>
+      <polyline points="62,38 84,60 62,82"/>
+    </g>
+    <!-- core dot, gold -->
+    <circle cx="60" cy="60" r="5" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Eyebrow / category label -->
+  <text x="262" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5" fill="#cca557" font-weight="bold">THE AI MARKETING OPERATING SYSTEM</text>
+  <line x1="263" y1="238" x2="700" y2="238" stroke="#a10000" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- ============ HEADLINE / FOCAL POINT ============ -->
+  <text x="258" y="320" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="92" fill="#ebebeb" letter-spacing="-1">Domination</text>
+  <text x="258" y="412" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="92" letter-spacing="-1">
+    <tspan fill="#db3838">Engine</tspan><tspan fill="#cca557" font-size="40" dy="-42">™</tspan>
+  </text>
+
+  <!-- ============ TAGLINE ============ -->
+  <text x="262" y="488" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#ebebeb" font-weight="bold">Stop collecting tools. Know your next move.</text>
+  <text x="262" y="528" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#bfbfbf">
+    A proprietary decision layer that tells you the #1 AI marketing move to make —
+  </text>
+  <text x="262" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#bfbfbf">
+    in what order, for your exact business — then ships the workflows to run it.
+  </text>
+
+  <!-- ============ FEATURE CHIPS ============ -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold">
+    <!-- chip 1 -->
+    <rect x="262" y="582" width="244" height="34" rx="17" fill="#181818" stroke="#a10000" stroke-width="1"/>
+    <text x="384" y="604" fill="#ebebeb" text-anchor="middle">Diagnosed &amp; sequenced</text>
+    <!-- chip 2 -->
+    <rect x="518" y="582" width="216" height="34" rx="17" fill="#181818" stroke="#a10000" stroke-width="1"/>
+    <text x="626" y="604" fill="#ebebeb" text-anchor="middle">Tool-agnostic workflows</text>
+    <!-- chip 3 -->
+    <rect x="746" y="582" width="180" height="34" rx="17" fill="#181818" stroke="#cca557" stroke-width="1"/>
+    <text x="836" y="604" fill="#cca557" text-anchor="middle">An owned asset</text>
+  </g>
+
+  <!-- ============ RIGHT-SIDE: THE MATRIX MOTIF ============ -->
+  <!-- A vertical "5-move triage" stack referencing Domination Matrix -->
+  <g transform="translate(960,130)">
+    <text x="105" y="0" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#bfbfbf" text-anchor="end" font-weight="bold">DOMINATION MATRIX™</text>
+
+    <!-- Move rows: sequenced numbers -->
+    <g font-family="Georgia, serif">
+      <!-- Move 1 — highlighted focal move -->
+      <rect x="-30" y="24" width="180" height="44" rx="6" fill="#181818" stroke="#db3838" stroke-width="1.5"/>
+      <circle cx="-6" cy="46" r="13" fill="url(#redGrad)"/>
+      <text x="-6" y="51" font-size="16" fill="#ebebeb" text-anchor="middle" font-weight="bold">1</text>
+      <text x="20" y="51" font-size="17" fill="#ebebeb" font-weight="bold">Your #1 move</text>
+
+      <!-- Move 2 -->
+      <rect x="-30" y="78" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="98" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="103" font-size="14" fill="#bfbfbf" text-anchor="middle">2</text>
+      <text x="18" y="103" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Next in sequence</text>
+
+      <!-- Move 3 -->
+      <rect x="-30" y="126" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="146" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="151" font-size="14" fill="#bfbfbf" text-anchor="middle">3</text>
+      <text x="18" y="151" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Then this</text>
+
+      <!-- Move 4 -->
+      <rect x="-30" y="174" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="194" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="199" font-size="14" fill="#bfbfbf" text-anchor="middle">4</text>
+      <text x="18" y="199" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">And this</text>
+
+      <!-- Move 5 -->
+      <rect x="-30" y="222" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="242" r="12" fill="none" stroke="#cca557" stroke-width="1.5"/>
+      <text x="-6" y="247" font-size="14" fill="#cca557" text-anchor="middle">5</text>
+      <text x="18" y="247" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Finish strong</text>
+    </g>
+
+    <!-- connecting sequence line -->
+    <line x1="-6" y1="59" x2="-6" y2="230" stroke="#a10000" stroke-width="1" opacity="0.5" stroke-dasharray="2 4"/>
+  </g>
+
+  <!-- Footer signature -->
+  <text x="600" y="44" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#bfbfbf" text-anchor="middle" font-weight="bold">PROPRIETARY DECISION LAYER · NO VENDOR LOCK-IN</text>
+</svg>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <p class="eyebrow">Step 1 — Free</p>
+        <h3>The Move Finder™ quiz</h3>
+        <p>Take the free AI Marketing Move Finder™ quiz. See the Engine read your situation and return your #1 move — before you spend a cent.</p>
+        <p><a class="btn-primary" href="#move-finder">Take the quiz — Free →</a></p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Step 2 — $27</p>
+        <h3>The Domination Matrix™ Starter</h3>
+        <p>Go deeper on your sequenced moves with the Starter — the low-risk next rung on the ladder.</p>
+        <p><a class="btn-gold" href="#buy">Get the Starter — $27 →</a></p>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">Step 3 — $97</p>
+        <h3>Own the Engine</h3>
+        <p>The full decision layer, the workflows, and the operating hub — owned once, yours to keep. The judgment, without the agency invoice.</p>
+        <p><a class="btn-gold" href="#buy">Own the Engine — $97 →</a></p>
+      </div>
+    </div>
+
+    <p class="lead">Stop evaluating and start executing — which move, in what order, for the business you actually run.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+
+    <div class="grid-2">
+
+      <div>
+        <p class="eyebrow">Domination Engine™</p>
+        <h2 class="headline" id="buy">Still asking <span class="accent">"what do I do next?"</span></h2>
+        <p class="lead">7 questions. No account. See the Engine work on <em>your</em> situation before you spend a cent.</p>
+        <p>
+          <a class="btn-primary" href="#quiz">Find My #1 Move — Free →</a>
+        </p>
+        <p>Already know you want the system? <a class="btn-gold" href="#buy">Own the Engine for $97 →</a></p>
+
+        <div class="card">
+          <p><strong>30-day money-back guarantee on every paid tier.</strong> Buy it, own it, start in minutes — no onboarding call to schedule, no waiting. If the diagnosis doesn't feel like <em>your</em> business, you walk away having spent nothing.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+
+        <nav class="card">
+          <p class="eyebrow">Closing Navigation</p>
+          <ul>
+            <li><a href="#problem">You're not behind. You're buried.</a></li>
+            <li><a href="#enemy">Why more stuff makes it worse</a></li>
+            <li><a href="#solution">Meet the Engine</a></li>
+            <li><a href="#offer">Everything inside the Engine</a></li>
+            <li><a href="#how">How it works — in 3 steps</a></li>
+            <li><a href="#quiz">The AI Marketing Move Finder™</a></li>
+          </ul>
+        </nav>
+
+        <div class="card">
+          <p class="eyebrow">Follow Along</p>
+          <div class="media"><svg viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine — Stop buying tools. Start making the right move.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="0.55" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#181818"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cca557"/>
+      <stop offset="1" stop-color="#a17f3a"/>
+    </linearGradient>
+    <linearGradient id="redfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#db3838"/>
+      <stop offset="1" stop-color="#a10000"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#db3838" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#a10000" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <rect width="1080" height="1080" fill="url(#glow)"/>
+
+  <!-- Faint matrix grid texture (brand-on-brand) -->
+  <g stroke="#181818" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="270" x2="1080" y2="270"/>
+    <line x1="0" y1="540" x2="1080" y2="540"/>
+    <line x1="0" y1="810" x2="1080" y2="810"/>
+    <line x1="270" y1="0" x2="270" y2="1080"/>
+    <line x1="540" y1="0" x2="540" y2="1080"/>
+    <line x1="810" y1="0" x2="810" y2="1080"/>
+  </g>
+
+  <!-- Frame border -->
+  <rect x="40" y="40" width="1000" height="1000" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="40" y="40" width="1000" height="6" fill="url(#redfade)"/>
+
+  <!-- Eyebrow / kicker -->
+  <g font-family="sans-serif">
+    <rect x="80" y="108" width="14" height="14" fill="#db3838"/>
+    <text x="112" y="120" fill="#bfbfbf" font-size="22" letter-spacing="6" font-weight="700">THE AI MARKETING OPERATING SYSTEM</text>
+  </g>
+
+  <!-- Focal headline -->
+  <g font-family="serif" fill="#ebebeb">
+    <text x="80" y="248" font-size="92" font-weight="700" letter-spacing="-1">Stop buying</text>
+    <text x="80" y="346" font-size="92" font-weight="700" letter-spacing="-1">tools. Start</text>
+    <text x="80" y="444" font-size="92" font-weight="700" letter-spacing="-1">making the</text>
+    <text x="80" y="542" font-size="92" font-weight="700" letter-spacing="-1" fill="#db3838">right move.</text>
+  </g>
+
+  <!-- Subhead -->
+  <text x="80" y="612" font-family="sans-serif" fill="#bfbfbf" font-size="27" font-weight="400">
+    One decision layer tells you the #1 move <tspan fill="#cca557" font-weight="700">— in sequence —</tspan>
+  </text>
+  <text x="80" y="650" font-family="sans-serif" fill="#bfbfbf" font-size="27" font-weight="400">
+    for your exact situation, then ships the workflows to run it.
+  </text>
+
+  <!-- Divider -->
+  <line x1="80" y1="700" x2="1000" y2="700" stroke="#181818" stroke-width="2"/>
+
+  <!-- Proof / result stat row -->
+  <g font-family="sans-serif">
+    <!-- Stat 1 -->
+    <text x="80" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">5</text>
+    <text x="80" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">moves, sequenced</text>
+    <text x="80" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— not 50 prompts</text>
+
+    <line x1="360" y1="745" x2="360" y2="880" stroke="#181818" stroke-width="2"/>
+
+    <!-- Stat 2 -->
+    <text x="408" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">$97</text>
+    <text x="408" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">owned core asset</text>
+    <text x="408" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— not a subscription</text>
+
+    <line x1="730" y1="745" x2="730" y2="880" stroke="#181818" stroke-width="2"/>
+
+    <!-- Stat 3 -->
+    <text x="778" y="800" fill="#cca557" font-family="serif" font-size="76" font-weight="700">0</text>
+    <text x="778" y="838" fill="#bfbfbf" font-size="20" letter-spacing="1">vendor lock-in</text>
+    <text x="778" y="866" fill="#bfbfbf" font-size="20" letter-spacing="1">— runs in any LLM</text>
+  </g>
+
+  <!-- CTA bar -->
+  <g>
+    <rect x="80" y="932" width="540" height="80" rx="4" fill="url(#redfade)"/>
+    <text x="350" y="982" text-anchor="middle" font-family="sans-serif" fill="#ebebeb" font-size="28" font-weight="700" letter-spacing="1">Run the AI Marketing Move Finder™</text>
+  </g>
+
+  <!-- Brand lockup -->
+  <g font-family="serif">
+    <text x="1000" y="975" text-anchor="end" fill="#ebebeb" font-size="34" font-weight="700">Domination Engine™</text>
+    <text x="1000" y="1006" text-anchor="end" font-family="sans-serif" fill="#bfbfbf" font-size="18" letter-spacing="2">POWERED BY THE DOMINATION MATRIX™</text>
+  </g>
+</svg></div>
+          <ul>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Founding-member list</a></li>
+            <li><a href="#">Organic content</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">One Last Nudge</p>
+      <p class="lead">Not one more subscription you'll cancel. Own it once for $97 — yours to keep. Stop evaluating and start executing, one prescribed move at a time.</p>
+      <p><a class="btn-primary" href="#quiz">Find My #1 Move — Free →</a></p>
+    </div>
+
+    <div class="grid-3">
+      <p class="muted">Domination Engine™, Domination Matrix™, and AI Marketing Move Finder™ are trademarks of the Domination Engine brand. All rights reserved.</p>
+      <p class="muted">Tool-agnostic. No new platform. No lock-in. Runs in whatever AI you already use.</p>
+      <p class="muted">© Domination Engine™ — AI Marketing Operating System. $97 one-time. Owned asset.</p>
+    </div>
+
+  </div>
+</section>
+</body></html>

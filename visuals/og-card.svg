@@ -1,0 +1,152 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto" role="img" aria-label="Domination Engine — the AI Marketing Operating System">
+  <defs>
+    <!-- Background gradient: black-dominant, subtle -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181818"/>
+      <stop offset="45%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+
+    <!-- Radial glow behind focal point, crimson -->
+    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a10000" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#a10000" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#a10000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gold metallic gradient for premium hairlines / mark -->
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cca557"/>
+      <stop offset="50%" stop-color="#e6cf95"/>
+      <stop offset="100%" stop-color="#cca557"/>
+    </linearGradient>
+
+    <!-- Red gradient for the brand-mark glyph -->
+    <linearGradient id="redGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#db3838"/>
+      <stop offset="100%" stop-color="#a10000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect x="0" y="0" width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Faint sequencing grid (the "matrix") — subtle texture, very low opacity -->
+  <g stroke="#181818" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Focal glow positioned near the mark -->
+  <ellipse cx="150" cy="315" rx="420" ry="360" fill="url(#crimsonGlow)"/>
+
+  <!-- Outer frame: thin gold hairline border, premium feel -->
+  <rect x="20" y="20" width="1160" height="590" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.55"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#db3838" stroke-width="1" opacity="0.18"/>
+
+  <!-- ============ BRAND MARK GLYPH ============ -->
+  <!-- Concentric "engine / orchestrator" mark: arrows sequencing into a core -->
+  <g transform="translate(112,180)">
+    <!-- outer ring -->
+    <circle cx="60" cy="60" r="58" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.85"/>
+    <!-- sequencing notches around ring -->
+    <g stroke="#a10000" stroke-width="3" stroke-linecap="round">
+      <line x1="60" y1="2" x2="60" y2="14"/>
+      <line x1="118" y1="60" x2="106" y2="60"/>
+      <line x1="60" y1="118" x2="60" y2="106"/>
+      <line x1="2" y1="60" x2="14" y2="60"/>
+    </g>
+    <!-- inner driving chevrons: the move-in-sequence motif -->
+    <g fill="none" stroke="url(#redGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="38,38 60,60 38,82"/>
+      <polyline points="62,38 84,60 62,82"/>
+    </g>
+    <!-- core dot, gold -->
+    <circle cx="60" cy="60" r="5" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Eyebrow / category label -->
+  <text x="262" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="5" fill="#cca557" font-weight="bold">THE AI MARKETING OPERATING SYSTEM</text>
+  <line x1="263" y1="238" x2="700" y2="238" stroke="#a10000" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- ============ HEADLINE / FOCAL POINT ============ -->
+  <text x="258" y="320" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="92" fill="#ebebeb" letter-spacing="-1">Domination</text>
+  <text x="258" y="412" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="92" letter-spacing="-1">
+    <tspan fill="#db3838">Engine</tspan><tspan fill="#cca557" font-size="40" dy="-42">™</tspan>
+  </text>
+
+  <!-- ============ TAGLINE ============ -->
+  <text x="262" y="488" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#ebebeb" font-weight="bold">Stop collecting tools. Know your next move.</text>
+  <text x="262" y="528" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#bfbfbf">
+    A proprietary decision layer that tells you the #1 AI marketing move to make —
+  </text>
+  <text x="262" y="558" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#bfbfbf">
+    in what order, for your exact business — then ships the workflows to run it.
+  </text>
+
+  <!-- ============ FEATURE CHIPS ============ -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold">
+    <!-- chip 1 -->
+    <rect x="262" y="582" width="244" height="34" rx="17" fill="#181818" stroke="#a10000" stroke-width="1"/>
+    <text x="384" y="604" fill="#ebebeb" text-anchor="middle">Diagnosed &amp; sequenced</text>
+    <!-- chip 2 -->
+    <rect x="518" y="582" width="216" height="34" rx="17" fill="#181818" stroke="#a10000" stroke-width="1"/>
+    <text x="626" y="604" fill="#ebebeb" text-anchor="middle">Tool-agnostic workflows</text>
+    <!-- chip 3 -->
+    <rect x="746" y="582" width="180" height="34" rx="17" fill="#181818" stroke="#cca557" stroke-width="1"/>
+    <text x="836" y="604" fill="#cca557" text-anchor="middle">An owned asset</text>
+  </g>
+
+  <!-- ============ RIGHT-SIDE: THE MATRIX MOTIF ============ -->
+  <!-- A vertical "5-move triage" stack referencing Domination Matrix -->
+  <g transform="translate(960,130)">
+    <text x="105" y="0" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#bfbfbf" text-anchor="end" font-weight="bold">DOMINATION MATRIX™</text>
+
+    <!-- Move rows: sequenced numbers -->
+    <g font-family="Georgia, serif">
+      <!-- Move 1 — highlighted focal move -->
+      <rect x="-30" y="24" width="180" height="44" rx="6" fill="#181818" stroke="#db3838" stroke-width="1.5"/>
+      <circle cx="-6" cy="46" r="13" fill="url(#redGrad)"/>
+      <text x="-6" y="51" font-size="16" fill="#ebebeb" text-anchor="middle" font-weight="bold">1</text>
+      <text x="20" y="51" font-size="17" fill="#ebebeb" font-weight="bold">Your #1 move</text>
+
+      <!-- Move 2 -->
+      <rect x="-30" y="78" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="98" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="103" font-size="14" fill="#bfbfbf" text-anchor="middle">2</text>
+      <text x="18" y="103" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Next in sequence</text>
+
+      <!-- Move 3 -->
+      <rect x="-30" y="126" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="146" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="151" font-size="14" fill="#bfbfbf" text-anchor="middle">3</text>
+      <text x="18" y="151" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Then this</text>
+
+      <!-- Move 4 -->
+      <rect x="-30" y="174" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="194" r="12" fill="none" stroke="#a10000" stroke-width="1.5"/>
+      <text x="-6" y="199" font-size="14" fill="#bfbfbf" text-anchor="middle">4</text>
+      <text x="18" y="199" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">And this</text>
+
+      <!-- Move 5 -->
+      <rect x="-30" y="222" width="180" height="40" rx="6" fill="#0a0a0a" stroke="#181818" stroke-width="1.5"/>
+      <circle cx="-6" cy="242" r="12" fill="none" stroke="#cca557" stroke-width="1.5"/>
+      <text x="-6" y="247" font-size="14" fill="#cca557" text-anchor="middle">5</text>
+      <text x="18" y="247" font-size="15" fill="#bfbfbf" font-family="Helvetica, Arial, sans-serif">Finish strong</text>
+    </g>
+
+    <!-- connecting sequence line -->
+    <line x1="-6" y1="59" x2="-6" y2="230" stroke="#a10000" stroke-width="1" opacity="0.5" stroke-dasharray="2 4"/>
+  </g>
+
+  <!-- Footer signature -->
+  <text x="600" y="44" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#bfbfbf" text-anchor="middle" font-weight="bold">PROPRIETARY DECISION LAYER · NO VENDOR LOCK-IN</text>
+</svg>

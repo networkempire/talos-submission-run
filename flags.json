@@ -1,0 +1,20 @@
+[
+  {
+    "id": "7eef08db",
+    "type": "review",
+    "subject": "offer",
+    "message": "offer: the critic\u2192fix loop stopped improving (diminishing returns) \u2014 needs your review.",
+    "recommendation": "Open the artifact (offer.md) and the critic review.",
+    "severity": "medium",
+    "status": "open"
+  },
+  {
+    "id": "33b7c90a",
+    "type": "review",
+    "subject": "salespage",
+    "message": "salespage: the critic\u2192fix loop stopped improving (diminishing returns) \u2014 needs your review.",
+    "recommendation": "Open the artifact (campaign/content/sales-page.md) and the critic review.",
+    "severity": "medium",
+    "status": "open"
+  }
+]

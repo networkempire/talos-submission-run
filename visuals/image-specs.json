@@ -1,0 +1,22 @@
+[
+  {
+    "name": "hero",
+    "aspect": "landscape",
+    "subject": "A single clear pathway carved through a dense, chaotic maze of tangled cables, scattered control knobs, and overlapping signal lines that fill the rest of the frame. At the start of the path stands one upright chess piece while hundreds of identical pieces lie toppled and scattered in the surrounding clutter. The lone path leads forward to a single illuminated marker set ahead of all the others."
+  },
+  {
+    "name": "in_use",
+    "aspect": "landscape",
+    "subject": "A desk where a long, messy pile of disconnected gears, switches, and loose dials is being funneled through a single sleek device into one clean ordered line of five numbered stepping stones extending across the surface. A hand rests calmly beside the ordered sequence rather than the chaotic heap. The numbered stones recede in clear order, the first one larger and closest to the viewer."
+  },
+  {
+    "name": "persona",
+    "aspect": "portrait",
+    "subject": "A solo business owner in their forties standing confidently in a small workspace, arms relaxed, looking directly ahead at a single floating arrow pointing one clear direction. Behind them, a dense swarm of tangled question marks and small floating tool icons drifts away out of focus. In their hand is one simple card while a discarded thick stack of pamphlets sits on the floor beside their feet."
+  },
+  {
+    "name": "environment",
+    "aspect": "landscape",
+    "subject": "An overhead view of a vast control room floor crowded with hundreds of blinking, contradictory dials and levers, with a single clean illuminated corridor cutting straight through the chaos toward one central command console. The corridor is empty and orderly while everything around it is overcrowded and tangled. At the far end of the corridor sits one solitary lever positioned ready to be pulled."
+  }
+]
